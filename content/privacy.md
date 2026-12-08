@@ -1,5 +1,6 @@
 ---
 title: "アクセス解析について"
+date: 2026-12-09T00:00:00+09:00
 description: "当サイトでのGoogleアナリティクスとCookieの利用について。"
 url: "/privacy/"
 build:
