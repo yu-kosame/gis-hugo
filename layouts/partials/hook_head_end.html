@@ -1,0 +1,13 @@
+{{- if and hugo.IsProduction (not hugo.IsServer) -}}
+<!-- Google Analytics 4: production builds only. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B4Z6HYD9E5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B4Z6HYD9E5', {
+    'allow_google_signals': false,
+    'allow_ad_personalization_signals': false
+  });
+</script>
+{{- end -}}
