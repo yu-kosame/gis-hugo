@@ -19,8 +19,9 @@
   {{ partialCached "head_css.html" "" "" }}
 
   <!-- Icons -->
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144-precomposed.png">
-  <link rel="shortcut icon" href="/favicon.png">
+  <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon">
+  <link rel="icon" href="/favicon.png?v=2" type="image/png" sizes="256x256">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 
   <!-- RSS etc -->
   {{ range .AlternativeOutputFormats -}}
@@ -29,9 +30,6 @@
 
   {{ partial "hook_head_end.html" . }}
 
-<!-- favicon（最後に置く。既存の png より後ろに） -->
-<link rel="icon" href="/favicon.ico" type="image/x-icon">
-<link rel="icon" href="/favicon.png" type="image/png">
 
 </head>
 
